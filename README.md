@@ -28,6 +28,26 @@ Users are authenticated individuals who manage contacts within the system.
 - Email address
 - Password
 
+### User Roles
+
+Users are divided into two types, the administrator and the normal users. The administrator manages the system while the normal users create and manage their contacts in the system.
+
+#### Admin
+
+- Create, edit, and delete users
+- Manage all contacts
+- Manage all organizations
+- View reports and analytics
+- Configure system settings
+
+#### User
+
+- Create and manage contacts
+- View and update assigned organizations
+- Manage their own profile
+- Cannot manage other users
+- Cannot access system settings
+
 ## Organizations
 
 Organizations represent companies, institutions, or groups that contacts may belong to.
