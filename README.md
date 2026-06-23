@@ -91,7 +91,7 @@ Contacts represent individuals managed by users.
 - Backend: [Laravel](https://laravel.com/docs/13.x/installation)
 - Dashboard: [Filament PHP](https://filamentphp.com/docs/5.x/introduction/overview)
 - RBAC (Role Based Access Control) : [Laravel Permission by Spartie](https://spatie.be/docs/laravel-permission/v8/introduction)
-- Database: [MySQL / MariaDB([]](https://www.mysql.com/)
+- Database: [MySQL / MariaDB](https://www.mysql.com/)
 - Authentication: [Laravel Authentication](https://laravel.com/docs/13.x/authentication)
 - ORM: [Laravel Eloquent ORM](https://laravel.com/docs/13.x/eloquent)
 
