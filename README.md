@@ -103,6 +103,10 @@ The primary objectives of this project are:
 - Simplify contact and organization management.
 - Ensure data integrity through relational database design.
 
+## Documentation
+
+- [Installation Guide](docs/installation.md)
+
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
